@@ -1,0 +1,37 @@
+StudentID,Name,Gender,Class,Section
+S001,Aarav Nair,Male,Class 8,A
+S002,Diya Bhat,Female,Class 8,A
+S003,Rohan Kulkarni,Male,Class 8,A
+S004, Ananya Verma ,Female,Class 8,A
+S005,Kabir Malhotra,Male,Class 8,A
+S006,Meera Iyer,Female,Class 8,A
+S007,Vivaan Nair,Male,Class 8,B
+S008,Priya Singh,Female,Class 8,B
+S009,Aditya Kulkarni,Male,Class 8,B
+S010,Sneha Rao,Female,Class 8,B
+S011,Arjun Malhotra,Male,Class 8,B
+S012,Kavya Mehta,Female,Class 8,B
+S013,Ishaan Nair,Male,Class 9,A
+S014,Riya Chauhan,Female,Class 9,A
+S015,Karan Kulkarni,Male,Class 9,A
+S016,Pooja Reddy,Female,Class 9,A
+S017,Dev Malhotra,Male,Class 9,A
+S018,Neha Sharma,Female,Class 9,A
+S019, Nikhil Nair ,Male,Class 9,B
+S020,Tanya Bhat,Female,Class 9,B
+S021,Pranav Kulkarni,Male,Class 9,B
+S022,Aditi Verma,Female,Class 9,B
+S023,Siddharth Malhotra,Male,Class 9,B
+S024,Nisha Iyer,Female,Class 9,B
+S025,Rahul Nair,Male,Class 10,A
+S026,Shruti Singh,Female,Class 10,A
+S027,Varun Kulkarni,Male,Class 10,A
+S028,Simran Rao,Female,Class 10,A
+S029,Manav Malhotra,Male,Class 10,A
+S030,Isha Mehta,Female,Class 10,A
+S031,Harsh Nair,Male,Class 10,B
+S032,Komal Chauhan,Female,Class 10,B
+S033,Yash Kulkarni,Male,Class 10,B
+S034,Aisha Reddy,Female,Class 10,B
+S035,Tarun Malhotra,Male,Class 10,B
+S036,Sakshi Sharma,Female,Class 10,B

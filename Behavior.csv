@@ -1,0 +1,143 @@
+StudentID,Date,BehaviorType,Notes
+S001,2025-11-17,Leadership,Led group science project
+S001,2026-01-12,Positive,Consistent homework submission
+S001,2026-03-09,Positive,Consistent homework submission
+S001,2026-03-23,Positive,
+S002,2025-11-03,Participation,Active in class discussion
+S002,2025-07-28,Positive,
+S002,2026-02-23,Positive,Helped classmates with lab work
+S003,2026-03-09,Positive,
+S003,2025-08-25,Leadership,Led group science project
+S003,2025-11-17,Positive,Consistent homework submission
+S003,2025-08-11,Disruptive,Talking repeatedly during lecture
+S003,2025-09-22,Late,
+S004,2026-01-12,Positive,Helped classmates with lab work
+S004,2026-03-09,Positive,Helped classmates with lab work
+S004,2025-12-15,Positive,Helped classmates with lab work
+S005,2025-12-01,Late,
+S005,2025-09-08,Warning,Incomplete assignment submitted
+S005,2026-04-06,Late,
+S005,2025-07-28,Positive,Helped classmates with lab work
+S005,2025-11-17,Late,Arrived 15 minutes after bell
+S006,2025-10-06,Disruptive,Talking repeatedly during lecture
+S006,2025-09-08,Late,Arrived 15 minutes after bell
+S006,2026-03-23,Late,
+S006,2026-03-09,Warning,Missed morning assembly
+S007,2025-08-11,Positive,
+S007,2025-08-25,Positive,
+S007,2026-02-23,Positive,Consistent homework submission
+S007,2025-07-14,Positive,Consistent homework submission
+S008,2026-01-26,Positive,
+S008,2025-07-14,Leadership,Led group science project
+S008,2025-12-15,Positive,Consistent homework submission
+S008,2025-10-20,Positive,Helped classmates with lab work
+S009,2025-12-15,Leadership,Led group science project
+S009,2025-08-11,Leadership,Led group science project
+S009,2026-03-09,Disruptive,Talking repeatedly during lecture
+S009,2026-03-23,Disruptive,Talking repeatedly during lecture
+S009,2025-07-14,Disruptive,Talking repeatedly during lecture
+S010,2025-08-25,Participation,Active in class discussion
+S010,2026-04-06,Positive,Consistent homework submission
+S010,2025-12-01,Late,
+S011,2026-02-23,Warning,Incomplete assignment submitted
+S011,2025-09-22,Warning,Incomplete assignment submitted
+S011,2025-09-08,Participation,Active in class discussion
+S011,2025-08-11,Positive,
+S011,2026-02-09,Warning,Missed morning assembly
+S012,2025-11-03,Late,Arrived 15 minutes after bell
+S012,2025-07-28,Participation,Active in class discussion
+S012,2025-10-06,Disruptive,Talking repeatedly during lecture
+S012,2025-11-17,Late,
+S013,2026-02-09,Leadership,Led group science project
+S013,2026-01-12,Participation,Active in class discussion
+S013,2025-12-01,Positive,
+S013,2025-09-22,Participation,Active in class discussion
+S013,2026-02-23,Positive,Helped classmates with lab work
+S014,2026-01-26,Participation,Active in class discussion
+S014,2025-08-11,Positive,Helped classmates with lab work
+S014,2026-04-20,Positive,Helped classmates with lab work
+S014,2025-09-22,Participation,Active in class discussion
+S014,2025-11-17,Participation,Active in class discussion
+S015,2026-02-09,Positive,Helped classmates with lab work
+S015,2026-01-26,Disruptive,Talking repeatedly during lecture
+S015,2025-09-22,Leadership,Led group science project
+S015,2026-04-20,Positive,Helped classmates with lab work
+S016,2026-01-12,Warning,Incomplete assignment submitted
+S016,2025-12-15,Warning,Incomplete assignment submitted
+S016,2026-03-09,Late,
+S017,2025-09-08,Disruptive,Talking repeatedly during lecture
+S017,2025-08-11,Positive,
+S017,2025-10-20,Positive,Consistent homework submission
+S018,2026-02-09,Warning,Missed morning assembly
+S018,2025-12-15,Disruptive,Talking repeatedly during lecture
+S018,2026-04-06,Warning,Incomplete assignment submitted
+S018,2026-04-20,Positive,Helped classmates with lab work
+S018,2025-08-11,Late,
+S019,2026-01-12,Leadership,Led group science project
+S019,2026-03-23,Positive,Consistent homework submission
+S019,2025-08-25,Positive,
+S019,2025-11-03,Participation,Active in class discussion
+S019,2026-03-09,Leadership,Led group science project
+S020,2025-08-25,Leadership,Led group science project
+S020,2025-09-08,Positive,Consistent homework submission
+S020,2025-08-11,Leadership,Led group science project
+S021,2025-12-01,Participation,Active in class discussion
+S021,2025-12-15,Warning,Incomplete assignment submitted
+S021,2025-08-11,Warning,Incomplete assignment submitted
+S022,2026-03-09,Warning,Incomplete assignment submitted
+S022,2025-10-20,Late,Arrived 15 minutes after bell
+S022,2025-08-25,Positive,
+S022,2025-10-06,Positive,
+S023,2026-04-20,Leadership,Led group science project
+S023,2025-08-11,Leadership,Led group science project
+S023,2026-04-06,Late,Arrived 15 minutes after bell
+S024,2025-12-01,Warning,Missed morning assembly
+S024,2025-08-11,Warning,Missed morning assembly
+S024,2026-02-09,Warning,Incomplete assignment submitted
+S025,2026-01-26,Positive,Helped classmates with lab work
+S025,2026-03-09,Positive,
+S025,2025-07-28,Positive,Consistent homework submission
+S026,2025-09-22,Participation,Active in class discussion
+S026,2026-04-20,Positive,
+S026,2025-12-01,Participation,Active in class discussion
+S026,2025-10-20,Positive,Helped classmates with lab work
+S027,2025-10-06,Positive,
+S027,2026-03-23,Positive,
+S027,2025-11-03,Positive,
+S027,2025-09-08,Warning,Incomplete assignment submitted
+S028,2026-04-20,Late,Arrived 15 minutes after bell
+S028,2025-12-01,Positive,
+S028,2025-07-28,Positive,Consistent homework submission
+S029,2026-01-26,Late,
+S029,2025-07-14,Late,Arrived 15 minutes after bell
+S029,2026-02-23,Warning,Incomplete assignment submitted
+S029,2025-11-17,Late,
+S029,2026-03-09,Disruptive,Talking repeatedly during lecture
+S030,2025-09-08,Disruptive,Talking repeatedly during lecture
+S030,2025-12-01,Late,Arrived 15 minutes after bell
+S030,2026-04-06,Late,
+S030,2025-12-15,Late,
+S030,2026-01-12,Late,Arrived 15 minutes after bell
+S031,2025-11-17,Positive,Consistent homework submission
+S031,2026-01-12,Positive,Consistent homework submission
+S031,2026-01-26,Participation,Active in class discussion
+S032,2025-12-01,Leadership,Led group science project
+S032,2025-10-06,Participation,Active in class discussion
+S032,2025-09-22,Leadership,Led group science project
+S032,2026-02-23,Positive,Helped classmates with lab work
+S032,2026-02-09,Positive,Helped classmates with lab work
+S033,2026-03-09,Positive,Helped classmates with lab work
+S033,2026-02-09,Leadership,Led group science project
+S033,2025-10-20,Leadership,Led group science project
+S033,2025-10-06,Positive,Helped classmates with lab work
+S034,2026-01-26,Late,
+S034,2025-09-08,Leadership,Led group science project
+S034,2025-11-03,Positive,
+S035,2025-12-15,Positive,
+S035,2026-03-23,Positive,
+S035,2025-11-17,Positive,
+S036,2026-04-20,Participation,Active in class discussion
+S036,2025-08-25,Participation,Active in class discussion
+S036,2025-09-08,Warning,Incomplete assignment submitted
+S036,2026-04-06,Leadership,Led group science project
+S036,2026-01-12,Positive,Helped classmates with lab work

@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "tt_subject_bar",
+  "position": {
+    "x": 10,
+    "y": 92,
+    "z": 1200,
+    "height": 140,
+    "width": 300,
+    "tabOrder": 1200
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Scores"
+                    }
+                  },
+                  "Property": "Subject"
+                }
+              },
+              "queryRef": "Scores.Subject",
+              "nativeQueryRef": "Subject"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Scores"
+                    }
+                  },
+                  "Property": "Average Score per Subject"
+                }
+              },
+              "queryRef": "Scores.Average Score per Subject",
+              "nativeQueryRef": "Average Score per Subject"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Scores by Subject'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

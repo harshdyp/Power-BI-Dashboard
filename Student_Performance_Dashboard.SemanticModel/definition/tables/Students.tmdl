@@ -1,0 +1,49 @@
+table Students
+	lineageTag: a1000001-0000-0000-0000-000000000001
+
+	measure 'Total Students' = DISTINCTCOUNT(Students[Student ID])
+		formatString: #,0
+		lineageTag: a1000001-0000-0000-0000-000000000101
+
+	column 'Student ID'
+		dataType: string
+		isKey
+		lineageTag: a1000001-0000-0000-0000-000000000011
+		summarizeBy: none
+		sourceColumn: Student ID
+
+	column Name
+		dataType: string
+		lineageTag: a1000001-0000-0000-0000-000000000012
+		summarizeBy: none
+		sourceColumn: Name
+
+	column Gender
+		dataType: string
+		lineageTag: a1000001-0000-0000-0000-000000000013
+		summarizeBy: none
+		sourceColumn: Gender
+
+	column Class
+		dataType: string
+		lineageTag: a1000001-0000-0000-0000-000000000014
+		summarizeBy: none
+		sourceColumn: Class
+
+	column Section
+		dataType: string
+		lineageTag: a1000001-0000-0000-0000-000000000015
+		summarizeBy: none
+		sourceColumn: Section
+
+	partition Students = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\rajpa\Downloads\PowerBI Dashboard\Students.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedType = Table.TransformColumnTypes(PromotedHeaders, {{"StudentID", type text}, {"Name", type text}, {"Gender", type text}, {"Class", type text}, {"Section", type text}}),
+				    TrimmedText = Table.TransformColumns(ChangedType, {{"Name", Text.Trim, type text}}),
+				    RenamedColumns = Table.RenameColumns(TrimmedText, {{"StudentID", "Student ID"}})
+				in
+				    RenamedColumns

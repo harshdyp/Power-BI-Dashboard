@@ -1,0 +1,541 @@
+StudentID,Subject,ExamType,Score,MaxScore,Term
+S001,Mathematics,Quiz,44,50,Term 1
+S001,Mathematics,Midterm,82,100,Term 2
+S001,Mathematics,Final,89,100,Term 3
+S001,Science,Quiz,41,50,Term 1
+S001,Science,Midterm,94,100,Term 2
+S001,Science,Final,96,100,Term 3
+S001,English,Quiz,46,50,Term 1
+S001,English,Midterm,83,100,Term 2
+S001,English,Final,92,100,Term 3
+S001,Social Studies,Quiz,39,50,Term 1
+S001,Social Studies,Midterm,85,100,Term 2
+S001,Social Studies,Final,93,100,Term 3
+S001,Computer Science,Quiz,41,50,Term 1
+S001,Computer Science,Midterm,88,100,Term 2
+S001,Computer Science,Final,98,100,Term 3
+S002,Mathematics,Quiz,43,50,Term 1
+S002,Mathematics,Midterm,86,100,Term 2
+S002,Mathematics,Final,94,100,Term 3
+S002,Science,Quiz,45,50,Term 1
+S002,Science,Midterm,82,100,Term 2
+S002,Science,Final,98,100,Term 3
+S002,English,Quiz,45,50,Term 1
+S002,English,Midterm,87,100,Term 2
+S002,English,Final,87,100,Term 3
+S002,Social Studies,Quiz,47,50,Term 1
+S002,Social Studies,Midterm,87,100,Term 2
+S002,Social Studies,Final,86,100,Term 3
+S002,Computer Science,Quiz,41,50,Term 1
+S002,Computer Science,Midterm,99,100,Term 2
+S002,Computer Science,Final,98,100,Term 3
+S003,Mathematics,Quiz,35,50,Term 1
+S003,Mathematics,Midterm,71,100,Term 2
+S003,Mathematics,Final,69,100,Term 3
+S003,Science,Quiz,37,50,Term 1
+S003,Science,Midterm,62,100,Term 2
+S003,Science,Final,69,100,Term 3
+S003,English,Quiz,35,50,Term 1
+S003,English,Midterm,68,100,Term 2
+S003,English,Final,78,100,Term 3
+S003,Social Studies,Quiz,32,50,Term 1
+S003,Social Studies,Midterm,71,100,Term 2
+S003,Social Studies,Final,55,100,Term 3
+S003,Computer Science,Quiz,28,50,Term 1
+S003,Computer Science,Midterm,62,100,Term 2
+S003,Computer Science,Final,59,100,Term 3
+S004,Mathematics,Quiz,27,50,Term 1
+S004,Mathematics,Midterm,54,100,Term 2
+S004,Mathematics,Final,62,100,Term 3
+S004,Science,Quiz,32,50,Term 1
+S004,Science,Midterm,61,100,Term 2
+S004,Science,Final,64,100,Term 3
+S004,English,Quiz,26,50,Term 1
+S004,English,Midterm,58,100,Term 2
+S004,English,Final,80,100,Term 3
+S004,Social Studies,Quiz,33,50,Term 1
+S004,Social Studies,Midterm,68,100,Term 2
+S004,Social Studies,Final,59,100,Term 3
+S004,Computer Science,Quiz,35,50,Term 1
+S004,Computer Science,Midterm,59,100,Term 2
+S004,Computer Science,Final,68,100,Term 3
+S005,Mathematics,Quiz,37,50,Term 1
+S005,Mathematics,Midterm,69,100,Term 2
+S005,Mathematics,Final,70,100,Term 3
+S005,Science,Quiz,33,50,Term 1
+S005,Science,Midterm,75,100,Term 2
+S005,Science,Final,76,100,Term 3
+S005,English,Quiz,27,50,Term 1
+S005,English,Midterm,52,100,Term 2
+S005,English,Final,63,100,Term 3
+S005,Social Studies,Quiz,27,50,Term 1
+S005,Social Studies,Midterm,57,100,Term 2
+S005,Social Studies,Final,80,100,Term 3
+S005,Computer Science,Quiz,37,50,Term 1
+S005,Computer Science,Midterm,63,100,Term 2
+S005,Computer Science,Final,75,100,Term 3
+S006,Mathematics,Quiz,13,50,Term 1
+S006,Mathematics,Midterm,39,100,Term 2
+S006,Mathematics,Final,34,100,Term 3
+S006,Science,Quiz,12,50,Term 1
+S006,Science,Midterm,27,100,Term 2
+S006,Science,Final,36,100,Term 3
+S006,English,Quiz,12,50,Term 1
+S006,English,Midterm,33,100,Term 2
+S006,English,Final,41,100,Term 3
+S006,Social Studies,Quiz,13,50,Term 1
+S006,Social Studies,Midterm,27,100,Term 2
+S006,Social Studies,Final,43,100,Term 3
+S006,Computer Science,Quiz,15,50,Term 1
+S006,Computer Science,Midterm,28,100,Term 2
+S006,Computer Science,Final,30,100,Term 3
+S007,Mathematics,Quiz,40,50,Term 1
+S007,Mathematics,Midterm,92,100,Term 2
+S007,Mathematics,Final,98,100,Term 3
+S007,Science,Quiz,42,50,Term 1
+S007,Science,Midterm,83,100,Term 2
+S007,Science,Final,91,100,Term 3
+S007,English,Quiz,47,50,Term 1
+S007,English,Midterm,90,100,Term 2
+S007,English,Final,99,100,Term 3
+S007,Social Studies,Quiz,46,50,Term 1
+S007,Social Studies,Midterm,82,100,Term 2
+S007,Social Studies,Final,97,100,Term 3
+S007,Computer Science,Quiz,46,50,Term 1
+S007,Computer Science,Midterm,94,100,Term 2
+S007,Computer Science,Final,92,100,Term 3
+S008,Mathematics,Quiz,44,50,Term 1
+S008,Mathematics,Midterm,84,100,Term 2
+S008,Mathematics,Final,92,100,Term 3
+S008,Science,Quiz,43,50,Term 1
+S008,Science,Midterm,97,100,Term 2
+S008,Science,Final,99,100,Term 3
+S008,English,Quiz,41,50,Term 1
+S008,English,Midterm,90,100,Term 2
+S008,English,Final,88,100,Term 3
+S008,Social Studies,Quiz,46,50,Term 1
+S008,Social Studies,Midterm,96,100,Term 2
+S008,Social Studies,Final,90,100,Term 3
+S008,Computer Science,Quiz,46,50,Term 1
+S008,Computer Science,Midterm,95,100,Term 2
+S008,Computer Science,Final,90,100,Term 3
+S009,Mathematics,Quiz,34,50,Term 1
+S009,Mathematics,Midterm,66,100,Term 2
+S009,Mathematics,Final,76,100,Term 3
+S009,Science,Quiz,31,50,Term 1
+S009,Science,Midterm,51,100,Term 2
+S009,Science,Final,63,100,Term 3
+S009,English,Quiz,24,50,Term 1
+S009,English,Midterm,77,100,Term 2
+S009,English,Final,79,100,Term 3
+S009,Social Studies,Quiz,35,50,Term 1
+S009,Social Studies,Midterm,60,100,Term 2
+S009,Social Studies,Final,56,100,Term 3
+S009,Computer Science,Quiz,37,50,Term 1
+S009,Computer Science,Midterm,81,100,Term 2
+S009,Computer Science,Final,59,100,Term 3
+S010,Mathematics,Quiz,30,50,Term 1
+S010,Mathematics,Midterm,53,100,Term 2
+S010,Mathematics,Final,75,100,Term 3
+S010,Science,Quiz,34,50,Term 1
+S010,Science,Midterm,55,100,Term 2
+S010,Science,Final,67,100,Term 3
+S010,English,Quiz,31,50,Term 1
+S010,English,Midterm,58,100,Term 2
+S010,English,Final,78,100,Term 3
+S010,Social Studies,Quiz,29,50,Term 1
+S010,Social Studies,Midterm,57,100,Term 2
+S010,Social Studies,Final,69,100,Term 3
+S010,Computer Science,Quiz,35,50,Term 1
+S010,Computer Science,Midterm,60,100,Term 2
+S010,Computer Science,Final,66,100,Term 3
+S011,Mathematics,Quiz,18,50,Term 1
+S011,Mathematics,Midterm,34,100,Term 2
+S011,Mathematics,Final,33,100,Term 3
+S011,Science,Quiz,14,50,Term 1
+S011,Science,Midterm,25,100,Term 2
+S011,Science,Final,30,100,Term 3
+S011,English,Quiz,12,50,Term 1
+S011,English,Midterm,33,100,Term 2
+S011,English,Final,30,100,Term 3
+S011,Social Studies,Quiz,11,50,Term 1
+S011,Social Studies,Midterm,24,100,Term 2
+S011,Social Studies,Final,37,100,Term 3
+S011,Computer Science,Quiz,13,50,Term 1
+S011,Computer Science,Midterm,41,100,Term 2
+S011,Computer Science,Final,44,100,Term 3
+S012,Mathematics,Quiz,10,50,Term 1
+S012,Mathematics,Midterm,27,100,Term 2
+S012,Mathematics,Final,37,100,Term 3
+S012,Science,Quiz,11,50,Term 1
+S012,Science,Midterm,25,100,Term 2
+S012,Science,Final,42,100,Term 3
+S012,English,Quiz,,50,Term 1
+S012,English,Midterm,31,100,Term 2
+S012,English,Final,39,100,Term 3
+S012,Social Studies,Quiz,16,50,Term 1
+S012,Social Studies,Midterm,26,100,Term 2
+S012,Social Studies,Final,28,100,Term 3
+S012,Computer Science,Quiz,15,50,Term 1
+S012,Computer Science,Midterm,33,100,Term 2
+S012,Computer Science,Final,37,100,Term 3
+S013,Mathematics,Quiz,43,50,Term 1
+S013,Mathematics,Midterm,89,100,Term 2
+S013,Mathematics,Final,97,100,Term 3
+S013,Science,Quiz,40,50,Term 1
+S013,Science,Midterm,88,100,Term 2
+S013,Science,Final,90,100,Term 3
+S013,English,Quiz,46,50,Term 1
+S013,English,Midterm,86,100,Term 2
+S013,English,Final,88,100,Term 3
+S013,Social Studies,Quiz,43,50,Term 1
+S013,Social Studies,Midterm,89,100,Term 2
+S013,Social Studies,Final,89,100,Term 3
+S013,Computer Science,Quiz,42,50,Term 1
+S013,Computer Science,Midterm,99,100,Term 2
+S013,Computer Science,Final,95,100,Term 3
+S014,Mathematics,Quiz,44,50,Term 1
+S014,Mathematics,Midterm,87,100,Term 2
+S014,Mathematics,Final,82,100,Term 3
+S014,Science,Quiz,47,50,Term 1
+S014,Science,Midterm,95,100,Term 2
+S014,Science,Final,99,100,Term 3
+S014,English,Quiz,46,50,Term 1
+S014,English,Midterm,96,100,Term 2
+S014,English,Final,88,100,Term 3
+S014,Social Studies,Quiz,43,50,Term 1
+S014,Social Studies,Midterm,85,100,Term 2
+S014,Social Studies,Final,91,100,Term 3
+S014,Computer Science,Quiz,41,50,Term 1
+S014,Computer Science,Midterm,91,100,Term 2
+S014,Computer Science,Final,99,100,Term 3
+S015,Mathematics,Quiz,25,50,Term 1
+S015,Mathematics,Midterm,69,100,Term 2
+S015,Mathematics,Final,63,100,Term 3
+S015,Science,Quiz,29,50,Term 1
+S015,Science,Midterm,78,100,Term 2
+S015,Science,Final,82,100,Term 3
+S015,English,Quiz,31,50,Term 1
+S015,English,Midterm,71,100,Term 2
+S015,English,Final,58,100,Term 3
+S015,Social Studies,Quiz,28,50,Term 1
+S015,Social Studies,Midterm,78,100,Term 2
+S015,Social Studies,Final,70,100,Term 3
+S015,Computer Science,Quiz,33,50,Term 1
+S015,Computer Science,Midterm,75,100,Term 2
+S015,Computer Science,Final,59,100,Term 3
+S016,Mathematics,Quiz,30,50,Term 1
+S016,Mathematics,Midterm,61,100,Term 2
+S016,Mathematics,Final,74,100,Term 3
+S016,Science,Quiz,26,50,Term 1
+S016,Science,Midterm,78,100,Term 2
+S016,Science,Final,56,100,Term 3
+S016,English,Quiz,26,50,Term 1
+S016,English,Midterm,68,100,Term 2
+S016,English,Final,73,100,Term 3
+S016,Social Studies,Quiz,27,50,Term 1
+S016,Social Studies,Midterm,54,100,Term 2
+S016,Social Studies,Final,79,100,Term 3
+S016,Computer Science,Quiz,28,50,Term 1
+S016,Computer Science,Midterm,71,100,Term 2
+S016,Computer Science,Final,74,100,Term 3
+S017,Mathematics,Quiz,27,50,Term 1
+S017,Mathematics,Midterm,63,100,Term 2
+S017,Mathematics,Final,65,100,Term 3
+S017,Science,Quiz,37,50,Term 1
+S017,Science,Midterm,57,100,Term 2
+S017,Science,Final,74,100,Term 3
+S017,English,Quiz,27,50,Term 1
+S017,English,Midterm,62,100,Term 2
+S017,English,Final,73,100,Term 3
+S017,Social Studies,Quiz,28,50,Term 1
+S017,Social Studies,Midterm,60,100,Term 2
+S017,Social Studies,Final,75,100,Term 3
+S017,Computer Science,Quiz,26,50,Term 1
+S017,Computer Science,Midterm,67,100,Term 2
+S017,Computer Science,Final,85,100,Term 3
+S018,Mathematics,Quiz,16,50,Term 1
+S018,Mathematics,Midterm,20,100,Term 2
+S018,Mathematics,Final,26,100,Term 3
+S018,Science,Quiz,12,50,Term 1
+S018,Science,Midterm,39,100,Term 2
+S018,Science,Final,41,100,Term 3
+S018,English,Quiz,17,50,Term 1
+S018,English,Midterm,29,100,Term 2
+S018,English,Final,29,100,Term 3
+S018,Social Studies,Quiz,17,50,Term 1
+S018,Social Studies,Midterm,35,100,Term 2
+S018,Social Studies,Final,36,100,Term 3
+S018,Computer Science,Quiz,19,50,Term 1
+S018,Computer Science,Midterm,37,100,Term 2
+S018,Computer Science,Final,29,100,Term 3
+S019,Mathematics,Quiz,44,50,Term 1
+S019,Mathematics,Midterm,83,100,Term 2
+S019,Mathematics,Final,92,100,Term 3
+S019,Science,Quiz,47,50,Term 1
+S019,Science,Midterm,84,100,Term 2
+S019,Science,Final,87,100,Term 3
+S019,English,Quiz,40,50,Term 1
+S019,English,Midterm,91,100,Term 2
+S019,English,Final,89,100,Term 3
+S019,Social Studies,Quiz,44,50,Term 1
+S019,Social Studies,Midterm,93,100,Term 2
+S019,Social Studies,Final,88,100,Term 3
+S019,Computer Science,Quiz,46,50,Term 1
+S019,Computer Science,Midterm,89,100,Term 2
+S019,Computer Science,Final,96,100,Term 3
+S020,Mathematics,Quiz,44,50,Term 1
+S020,Mathematics,Midterm,92,100,Term 2
+S020,Mathematics,Final,82,100,Term 3
+S020,Science,Quiz,42,50,Term 1
+S020,Science,Midterm,86,100,Term 2
+S020,Science,Final,85,100,Term 3
+S020,English,Quiz,45,50,Term 1
+S020,English,Midterm,92,100,Term 2
+S020,English,Final,89,100,Term 3
+S020,Social Studies,Quiz,45,50,Term 1
+S020,Social Studies,Midterm,91,100,Term 2
+S020,Social Studies,Final,92,100,Term 3
+S020,Computer Science,Quiz,41,50,Term 1
+S020,Computer Science,Midterm,86,100,Term 2
+S020,Computer Science,Final,99,100,Term 3
+S021,Mathematics,Quiz,34,50,Term 1
+S021,Mathematics,Midterm,62,100,Term 2
+S021,Mathematics,Final,73,100,Term 3
+S021,Science,Quiz,32,50,Term 1
+S021,Science,Midterm,55,100,Term 2
+S021,Science,Final,58,100,Term 3
+S021,English,Quiz,28,50,Term 1
+S021,English,Midterm,76,100,Term 2
+S021,English,Final,76,100,Term 3
+S021,Social Studies,Quiz,36,50,Term 1
+S021,Social Studies,Midterm,76,100,Term 2
+S021,Social Studies,Final,60,100,Term 3
+S021,Computer Science,Quiz,28,50,Term 1
+S021,Computer Science,Midterm,57,100,Term 2
+S021,Computer Science,Final,79,100,Term 3
+S022,Mathematics,Quiz,34,50,Term 1
+S022,Mathematics,Midterm,58,100,Term 2
+S022,Mathematics,Final,67,100,Term 3
+S022,Science,Quiz,26,50,Term 1
+S022,Science,Midterm,77,100,Term 2
+S022,Science,Final,78,100,Term 3
+S022,English,Quiz,37,50,Term 1
+S022,English,Midterm,74,100,Term 2
+S022,English,Final,79,100,Term 3
+S022,Social Studies,Quiz,24,50,Term 1
+S022,Social Studies,Midterm,72,100,Term 2
+S022,Social Studies,Final,63,100,Term 3
+S022,Computer Science,Quiz,38,50,Term 1
+S022,Computer Science,Midterm,76,100,Term 2
+S022,Computer Science,Final,81,100,Term 3
+S023,Mathematics,Quiz,33,50,Term 1
+S023,Mathematics,Midterm,54,100,Term 2
+S023,Mathematics,Final,72,100,Term 3
+S023,Science,Quiz,25,50,Term 1
+S023,Science,Midterm,75,100,Term 2
+S023,Science,Final,78,100,Term 3
+S023,English,Quiz,27,50,Term 1
+S023,English,Midterm,74,100,Term 2
+S023,English,Final,67,100,Term 3
+S023,Social Studies,Quiz,28,50,Term 1
+S023,Social Studies,Midterm,73,100,Term 2
+S023,Social Studies,Final,60,100,Term 3
+S023,Computer Science,Quiz,25,50,Term 1
+S023,Computer Science,Midterm,59,100,Term 2
+S023,Computer Science,Final,66,100,Term 3
+S024,Mathematics,Quiz,15,50,Term 1
+S024,Mathematics,Midterm,35,100,Term 2
+S024,Mathematics,Final,27,100,Term 3
+S024,Science,Quiz,15,50,Term 1
+S024,Science,Midterm,30,100,Term 2
+S024,Science,Final,43,100,Term 3
+S024,English,Quiz,14,50,Term 1
+S024,English,Midterm,39,100,Term 2
+S024,English,Final,28,100,Term 3
+S024,Social Studies,Quiz,18,50,Term 1
+S024,Social Studies,Midterm,26,100,Term 2
+S024,Social Studies,Final,42,100,Term 3
+S024,Computer Science,Quiz,13,50,Term 1
+S024,Computer Science,Midterm,28,100,Term 2
+S024,Computer Science,Final,36,100,Term 3
+S025,Mathematics,Quiz,45,50,Term 1
+S025,Mathematics,Midterm,87,100,Term 2
+S025,Mathematics,Final,95,100,Term 3
+S025,Science,Quiz,43,50,Term 1
+S025,Science,Midterm,88,100,Term 2
+S025,Science,Final,94,100,Term 3
+S025,English,Quiz,41,50,Term 1
+S025,English,Midterm,93,100,Term 2
+S025,English,Final,85,100,Term 3
+S025,Social Studies,Quiz,46,50,Term 1
+S025,Social Studies,Midterm,91,100,Term 2
+S025,Social Studies,Final,97,100,Term 3
+S025,Computer Science,Quiz,46,50,Term 1
+S025,Computer Science,Midterm,96,100,Term 2
+S025,Computer Science,Final,94,100,Term 3
+S026,Mathematics,Quiz,40,50,Term 1
+S026,Mathematics,Midterm,93,100,Term 2
+S026,Mathematics,Final,90,100,Term 3
+S026,Science,Quiz,42,50,Term 1
+S026,Science,Midterm,96,100,Term 2
+S026,Science,Final,97,100,Term 3
+S026,English,Quiz,41,50,Term 1
+S026,English,Midterm,87,100,Term 2
+S026,English,Final,92,100,Term 3
+S026,Social Studies,Quiz,42,50,Term 1
+S026,Social Studies,Midterm,87,100,Term 2
+S026,Social Studies,Final,87,100,Term 3
+S026,Computer Science,Quiz,44,50,Term 1
+S026,Computer Science,Midterm,99,100,Term 2
+S026,Computer Science,Final,99,100,Term 3
+S027,Mathematics,Quiz,36,50,Term 1
+S027,Mathematics,Midterm,68,100,Term 2
+S027,Mathematics,Final,62,100,Term 3
+S027,Science,Quiz,31,50,Term 1
+S027,Science,Midterm,51,100,Term 2
+S027,Science,Final,62,100,Term 3
+S027,English,Quiz,30,50,Term 1
+S027,English,Midterm,67,100,Term 2
+S027,English,Final,72,100,Term 3
+S027,Social Studies,Quiz,30,50,Term 1
+S027,Social Studies,Midterm,63,100,Term 2
+S027,Social Studies,Final,60,100,Term 3
+S027,Computer Science,Quiz,32,50,Term 1
+S027,Computer Science,Midterm,79,100,Term 2
+S027,Computer Science,Final,79,100,Term 3
+S028,Mathematics,Quiz,26,50,Term 1
+S028,Mathematics,Midterm,53,100,Term 2
+S028,Mathematics,Final,68,100,Term 3
+S028,Science,Quiz,32,50,Term 1
+S028,Science,Midterm,,100,Term 2
+S028,Science,Final,77,100,Term 3
+S028,English,Quiz,34,50,Term 1
+S028,English,Midterm,70,100,Term 2
+S028,English,Final,60,100,Term 3
+S028,Social Studies,Quiz,26,50,Term 1
+S028,Social Studies,Midterm,52,100,Term 2
+S028,Social Studies,Final,61,100,Term 3
+S028,Computer Science,Quiz,32,50,Term 1
+S028,Computer Science,Midterm,78,100,Term 2
+S028,Computer Science,Final,59,100,Term 3
+S029,Mathematics,Quiz,13,50,Term 1
+S029,Mathematics,Midterm,34,100,Term 2
+S029,Mathematics,Final,29,100,Term 3
+S029,Science,Quiz,15,50,Term 1
+S029,Science,Midterm,31,100,Term 2
+S029,Science,Final,30,100,Term 3
+S029,English,Quiz,15,50,Term 1
+S029,English,Midterm,23,100,Term 2
+S029,English,Final,39,100,Term 3
+S029,Social Studies,Quiz,16,50,Term 1
+S029,Social Studies,Midterm,25,100,Term 2
+S029,Social Studies,Final,33,100,Term 3
+S029,Computer Science,Quiz,12,50,Term 1
+S029,Computer Science,Midterm,42,100,Term 2
+S029,Computer Science,Final,38,100,Term 3
+S030,Mathematics,Quiz,10,50,Term 1
+S030,Mathematics,Midterm,27,100,Term 2
+S030,Mathematics,Final,40,100,Term 3
+S030,Science,Quiz,13,50,Term 1
+S030,Science,Midterm,37,100,Term 2
+S030,Science,Final,37,100,Term 3
+S030,English,Quiz,18,50,Term 1
+S030,English,Midterm,33,100,Term 2
+S030,English,Final,42,100,Term 3
+S030,Social Studies,Quiz,17,50,Term 1
+S030,Social Studies,Midterm,33,100,Term 2
+S030,Social Studies,Final,38,100,Term 3
+S030,Computer Science,Quiz,15,50,Term 1
+S030,Computer Science,Midterm,40,100,Term 2
+S030,Computer Science,Final,38,100,Term 3
+S031,Mathematics,Quiz,46,50,Term 1
+S031,Mathematics,Midterm,94,100,Term 2
+S031,Mathematics,Final,93,100,Term 3
+S031,Science,Quiz,41,50,Term 1
+S031,Science,Midterm,86,100,Term 2
+S031,Science,Final,95,100,Term 3
+S031,English,Quiz,45,50,Term 1
+S031,English,Midterm,90,100,Term 2
+S031,English,Final,95,100,Term 3
+S031,Social Studies,Quiz,41,50,Term 1
+S031,Social Studies,Midterm,83,100,Term 2
+S031,Social Studies,Final,90,100,Term 3
+S031,Computer Science,Quiz,43,50,Term 1
+S031,Computer Science,Midterm,90,100,Term 2
+S031,Computer Science,Final,97,100,Term 3
+S032,Mathematics,Quiz,40,50,Term 1
+S032,Mathematics,Midterm,86,100,Term 2
+S032,Mathematics,Final,96,100,Term 3
+S032,Science,Quiz,45,50,Term 1
+S032,Science,Midterm,83,100,Term 2
+S032,Science,Final,92,100,Term 3
+S032,English,Quiz,43,50,Term 1
+S032,English,Midterm,89,100,Term 2
+S032,English,Final,88,100,Term 3
+S032,Social Studies,Quiz,42,50,Term 1
+S032,Social Studies,Midterm,96,100,Term 2
+S032,Social Studies,Final,94,100,Term 3
+S032,Computer Science,Quiz,46,50,Term 1
+S032,Computer Science,Midterm,99,100,Term 2
+S032,Computer Science,Final,99,100,Term 3
+S033,Mathematics,Quiz,29,50,Term 1
+S033,Mathematics,Midterm,51,100,Term 2
+S033,Mathematics,Final,64,100,Term 3
+S033,Science,Quiz,34,50,Term 1
+S033,Science,Midterm,75,100,Term 2
+S033,Science,Final,81,100,Term 3
+S033,English,Quiz,29,50,Term 1
+S033,English,Midterm,72,100,Term 2
+S033,English,Final,69,100,Term 3
+S033,Social Studies,Quiz,32,50,Term 1
+S033,Social Studies,Midterm,57,100,Term 2
+S033,Social Studies,Final,60,100,Term 3
+S033,Computer Science,Quiz,31,50,Term 1
+S033,Computer Science,Midterm,55,100,Term 2
+S033,Computer Science,Final,66,100,Term 3
+S034,Mathematics,Quiz,33,50,Term 1
+S034,Mathematics,Midterm,62,100,Term 2
+S034,Mathematics,Final,59,100,Term 3
+S034,Science,Quiz,30,50,Term 1
+S034,Science,Midterm,55,100,Term 2
+S034,Science,Final,71,100,Term 3
+S034,English,Quiz,24,50,Term 1
+S034,English,Midterm,62,100,Term 2
+S034,English,Final,70,100,Term 3
+S034,Social Studies,Quiz,24,50,Term 1
+S034,Social Studies,Midterm,69,100,Term 2
+S034,Social Studies,Final,58,100,Term 3
+S034,Computer Science,Quiz,31,50,Term 1
+S034,Computer Science,Midterm,55,100,Term 2
+S034,Computer Science,Final,68,100,Term 3
+S035,Mathematics,Quiz,26,50,Term 1
+S035,Mathematics,Midterm,60,100,Term 2
+S035,Mathematics,Final,75,100,Term 3
+S035,Science,Quiz,29,50,Term 1
+S035,Science,Midterm,72,100,Term 2
+S035,Science,Final,77,100,Term 3
+S035,English,Quiz,27,50,Term 1
+S035,English,Midterm,53,100,Term 2
+S035,English,Final,55,100,Term 3
+S035,Social Studies,Quiz,31,50,Term 1
+S035,Social Studies,Midterm,79,100,Term 2
+S035,Social Studies,Final,64,100,Term 3
+S035,Computer Science,Quiz,34,50,Term 1
+S035,Computer Science,Midterm,76,100,Term 2
+S035,Computer Science,Final,75,100,Term 3
+S036,Mathematics,Quiz,34,50,Term 1
+S036,Mathematics,Midterm,78,100,Term 2
+S036,Mathematics,Final,60,100,Term 3
+S036,Science,Quiz,24,50,Term 1
+S036,Science,Midterm,55,100,Term 2
+S036,Science,Final,58,100,Term 3
+S036,English,Quiz,33,50,Term 1
+S036,English,Midterm,67,100,Term 2
+S036,English,Final,60,100,Term 3
+S036,Social Studies,Quiz,33,50,Term 1
+S036,Social Studies,Midterm,72,100,Term 2
+S036,Social Studies,Final,59,100,Term 3
+S036,Computer Science,Quiz,34,50,Term 1
+S036,Computer Science,Midterm,75,100,Term 2
+S036,Computer Science,Final,60,100,Term 3

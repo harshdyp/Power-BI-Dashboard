@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "StudentProfile",
+  "displayName": "Student Profile",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "DrillthroughStudentName",
+        "howCreated": "Drillthrough",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Students"
+              }
+            },
+            "Property": "Name"
+          }
+        }
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "StudentProfileBinding",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "boundFilter": "DrillthroughStudentName",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Students"
+              }
+            },
+            "Property": "Name"
+          }
+        }
+      }
+    ]
+  }
+}

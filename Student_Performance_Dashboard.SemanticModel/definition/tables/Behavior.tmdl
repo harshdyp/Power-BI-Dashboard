@@ -1,0 +1,44 @@
+table Behavior
+	lineageTag: a4000004-0000-0000-0000-000000000001
+
+	measure 'Behavior Count per Type' = COUNTROWS(Behavior)
+		formatString: #,0
+		lineageTag: a4000004-0000-0000-0000-000000000101
+
+	column 'Student ID'
+		dataType: string
+		lineageTag: a4000004-0000-0000-0000-000000000011
+		summarizeBy: none
+		sourceColumn: Student ID
+
+	column Date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: a4000004-0000-0000-0000-000000000012
+		summarizeBy: none
+		sourceColumn: Date
+
+	column 'Behavior Type'
+		dataType: string
+		lineageTag: a4000004-0000-0000-0000-000000000013
+		summarizeBy: none
+		sourceColumn: Behavior Type
+
+	column Notes
+		dataType: string
+		lineageTag: a4000004-0000-0000-0000-000000000014
+		summarizeBy: none
+		sourceColumn: Notes
+
+	partition Behavior = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\rajpa\Downloads\PowerBI Dashboard\Behavior.csv"), [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedType = Table.TransformColumnTypes(PromotedHeaders, {{"StudentID", type text}, {"Date", type date}, {"BehaviorType", type text}, {"Notes", type text}}),
+				    ReplacedEmpty = Table.ReplaceValue(ChangedType, "", "No notes", Replacer.ReplaceValue, {"Notes"}),
+				    ReplacedNulls = Table.ReplaceValue(ReplacedEmpty, null, "No notes", Replacer.ReplaceValue, {"Notes"}),
+				    RenamedColumns = Table.RenameColumns(ReplacedNulls, {{"StudentID", "Student ID"}, {"BehaviorType", "Behavior Type"}})
+				in
+				    RenamedColumns

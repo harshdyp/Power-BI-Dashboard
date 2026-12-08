@@ -1,0 +1,81 @@
+table Scores
+	lineageTag: a2000002-0000-0000-0000-000000000001
+
+	measure 'Average Score' = AVERAGE(Scores[% Score])
+		formatString: 0.0%
+		lineageTag: a2000002-0000-0000-0000-000000000101
+
+	measure 'Average Score per Subject' = AVERAGE(Scores[% Score])
+		formatString: 0.0%
+		lineageTag: a2000002-0000-0000-0000-000000000102
+
+	measure 'Performance Category' =
+			VAR AvgScore = [Average Score]
+			RETURN
+			IF(
+			    ISBLANK(AvgScore),
+			    BLANK(),
+			    SWITCH(
+			        TRUE(),
+			        AvgScore > 0.8, "High",
+			        AvgScore >= 0.4, "Medium",
+			        "Low"
+			    )
+			)
+		lineageTag: a2000002-0000-0000-0000-000000000103
+
+	column 'Student ID'
+		dataType: string
+		lineageTag: a2000002-0000-0000-0000-000000000011
+		summarizeBy: none
+		sourceColumn: Student ID
+
+	column Subject
+		dataType: string
+		lineageTag: a2000002-0000-0000-0000-000000000012
+		summarizeBy: none
+		sourceColumn: Subject
+
+	column 'Exam Type'
+		dataType: string
+		lineageTag: a2000002-0000-0000-0000-000000000013
+		summarizeBy: none
+		sourceColumn: Exam Type
+
+	column Score
+		dataType: int64
+		formatString: 0
+		lineageTag: a2000002-0000-0000-0000-000000000014
+		summarizeBy: sum
+		sourceColumn: Score
+
+	column 'Max Score'
+		dataType: int64
+		formatString: 0
+		lineageTag: a2000002-0000-0000-0000-000000000015
+		summarizeBy: sum
+		sourceColumn: Max Score
+
+	column Term
+		dataType: string
+		lineageTag: a2000002-0000-0000-0000-000000000016
+		summarizeBy: none
+		sourceColumn: Term
+
+	column '% Score' = DIVIDE(Scores[Score], Scores[Max Score], 0)
+		dataType: double
+		formatString: 0.0%
+		lineageTag: a2000002-0000-0000-0000-000000000017
+		summarizeBy: average
+
+	partition Scores = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\rajpa\Downloads\PowerBI Dashboard\Scores.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedType = Table.TransformColumnTypes(PromotedHeaders, {{"StudentID", type text}, {"Subject", type text}, {"ExamType", type text}, {"Score", Int64.Type}, {"MaxScore", Int64.Type}, {"Term", type text}}),
+				    ReplacedNulls = Table.ReplaceValue(ChangedType, null, 0, Replacer.ReplaceValue, {"Score"}),
+				    RenamedColumns = Table.RenameColumns(ReplacedNulls, {{"StudentID", "Student ID"}, {"ExamType", "Exam Type"}, {"MaxScore", "Max Score"}})
+				in
+				    RenamedColumns

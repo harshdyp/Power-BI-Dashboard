@@ -1,0 +1,48 @@
+table Attendance
+	lineageTag: a3000003-0000-0000-0000-000000000001
+
+	measure 'Attendance %' = DIVIDE(CALCULATE(COUNTROWS(Attendance), Attendance[Status] = "Present"), COUNTROWS(Attendance), 0)
+		formatString: 0.0%
+		lineageTag: a3000003-0000-0000-0000-000000000101
+
+	measure 'Average Attendance' = [Attendance %]
+		formatString: 0.0%
+		lineageTag: a3000003-0000-0000-0000-000000000102
+
+	column 'Student ID'
+		dataType: string
+		lineageTag: a3000003-0000-0000-0000-000000000011
+		summarizeBy: none
+		sourceColumn: Student ID
+
+	column Date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: a3000003-0000-0000-0000-000000000012
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Status
+		dataType: string
+		lineageTag: a3000003-0000-0000-0000-000000000013
+		summarizeBy: none
+		sourceColumn: Status
+
+	column Reason
+		dataType: string
+		lineageTag: a3000003-0000-0000-0000-000000000014
+		summarizeBy: none
+		sourceColumn: Reason
+
+	partition Attendance = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\rajpa\Downloads\PowerBI Dashboard\Attendance.csv"), [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedType = Table.TransformColumnTypes(PromotedHeaders, {{"StudentID", type text}, {"Date", type date}, {"Status", type text}, {"Reason", type text}}),
+				    ReplacedEmpty = Table.ReplaceValue(ChangedType, "", "None", Replacer.ReplaceValue, {"Reason"}),
+				    ReplacedNulls = Table.ReplaceValue(ReplacedEmpty, null, "None", Replacer.ReplaceValue, {"Reason"}),
+				    RenamedColumns = Table.RenameColumns(ReplacedNulls, {{"StudentID", "Student ID"}})
+				in
+				    RenamedColumns

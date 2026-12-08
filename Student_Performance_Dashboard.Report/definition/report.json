@@ -1,0 +1,25 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.1.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY24SU10",
+      "reportTheme": {
+        "name": "CY24SU10",
+        "version": "2.5.0",
+        "dataColors": [
+          "#118DFF",
+          "#12239E",
+          "#E66C37",
+          "#6B007B",
+          "#E044A7",
+          "#744EC2"
+        ]
+      }
+    }
+  },
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "defaultFilterPaneSearch": true,
+    "allowChangeFilterTypes": true
+  }
+}

@@ -1,0 +1,11 @@
+relationship Scores_to_Students
+	fromColumn: Scores.'Student ID'
+	toColumn: Students.'Student ID'
+
+relationship Attendance_to_Students
+	fromColumn: Attendance.'Student ID'
+	toColumn: Students.'Student ID'
+
+relationship Behavior_to_Students
+	fromColumn: Behavior.'Student ID'
+	toColumn: Students.'Student ID'

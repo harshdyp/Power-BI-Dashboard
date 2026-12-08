@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "donut_behavior",
+  "position": {
+    "x": 778,
+    "y": 458,
+    "z": 3300,
+    "height": 246,
+    "width": 482,
+    "tabOrder": 3300
+  },
+  "visual": {
+    "visualType": "donutChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Behavior"
+                    }
+                  },
+                  "Property": "Behavior Type"
+                }
+              },
+              "queryRef": "Behavior.Behavior Type",
+              "nativeQueryRef": "Behavior Type"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Behavior"
+                    }
+                  },
+                  "Property": "Behavior Count per Type"
+                }
+              },
+              "queryRef": "Behavior.Behavior Count per Type",
+              "nativeQueryRef": "Behavior Count per Type"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Behavior Types Distribution'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
